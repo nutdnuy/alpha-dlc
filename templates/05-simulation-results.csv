@@ -1,0 +1,3 @@
+candidate_id,run_id,status,primary_metric,secondary_metric,turnover,drawdown,failed_checks,result_bucket,notes
+CAND-001,RUN-001,completed,,,,,,blocked,"not tested yet"
+

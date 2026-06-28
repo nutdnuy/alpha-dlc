@@ -1,0 +1,3 @@
+candidate_id,status,source_id,hypothesis_id,final_expression_or_code_path,settings,last_result_bucket,decision,next_action,last_updated
+CAND-001,candidate,SRC-001,HYP-001,"",baseline,blocked,park,"fill artifacts",2026-06-28
+
